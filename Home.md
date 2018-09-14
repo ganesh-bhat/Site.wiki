@@ -1,10 +1,10 @@
 # Topics 
 1. REST API with JAX-RS
 2. Deploying on webserver ( Tomcat with servlet container ) and exploring J2EE web container aspecs
-* * - [ ] JAX-RS
+* * - [ ] JAX-RS :+1:
 * * - [ ] JAX-WS
 * * - [ ] Web Sockets
-* * - [ ] JSF-JSP-Servlets
+* * - [ ] JSF-JSP-Servlets :+1:
 
 3. Deploying on Application Server and using its services
 [Book to read](https://www.safaribooksonline.com/library/view/professional-oracle-weblogic/9780470484302/)
@@ -45,36 +45,36 @@ Other Weblogic features
 * * JAVA EE patterns
 
 5. Java (9) topics
-* * Concurrency
-* * * concurrent collections 
-* * * Thread management - fork join, thread pool
-* * * Thread synchronization - Concurrent utils ( locks, mutex, condition variables)
+- Concurrency :+1:
+  - concurrent collections 
+  - Thread management - fork join, thread pool
+  - Thread synchronization - Concurrent utils ( locks, mutex, condition variables)
 References ( [1](https://www.safaribooksonline.com/videos/java-9-concurrency/9781788626187), [2](https://www.safaribooksonline.com/videos/java-9-concurrency/9781788479639), [3](https://www.safaribooksonline.com/videos/java-concurrency-2-e/9780134510644), [4](https://www.safaribooksonline.com/videos/java-9-concurrency/9781788478199)) 
-* * Streams
-* * Modules
-* * DOM & SAX
-* * Generics and type erasure
-* * Annotations and reflection
-* * Java async IO
-* * Regex
-* * Networking, RMI, IO, Logging
-* * Scripting
-* * Internationalization
-* * Date time
-* * Cryptography
-* * Cloning
-* * Serialization
-* * Collection classes
-* * JMH based micro benchmarking java - [reference](https://www.safaribooksonline.com/videos/high-performance-java/9781787281042)
+- Streams
+- Modules
+- DOM & SAX
+- Generics and type erasure :+1:
+- Annotations and reflection
+- Java async IO
+- Regex :+1:
+- Networking, RMI, IO, Logging
+- Scripting
+- Internationalization
+- Date time
+- Cryptography
+- Cloning :+1:
+- Serialization :+1:
+- Collection classes :+1:
+- JMH based micro benchmarking java - [reference](https://www.safaribooksonline.com/videos/high-performance-java/9781787281042)
 
 6. Java Internals
 [Reference](https://www.safaribooksonline.com/library/view/inside-javatm-2/0201787911/)
-* * VM internals
-* * Class format and class loading and security architecture
-* * Garbage collection
-* * Class format and class loading
-* * Java performance tuning
-* * Micro bench-marking with JMH [video](https://www.safaribooksonline.com/videos/high-performance-java/9781787281042/9781787281042-video2_2) 
+* * VM internals :+1:
+* * Class format and class loading and security architecture :+1:
+* * Garbage collection :+1:
+* * Class format and class loading :+1:
+* * Java performance tuning :+1:
+* * Micro bench-marking with JMH [video](https://www.safaribooksonline.com/videos/high-performance-java/9781787281042/9781787281042-video2_2)  
 * * Java performance tuning - [Optimizing java with java internals](https://www.safaribooksonline.com/library/view/optimizing-java/9781771374866/)
 * * JVM flags for debugging
 
@@ -103,11 +103,11 @@ References ( [1](https://www.safaribooksonline.com/videos/java-9-concurrency/978
 10. Databases
 * * SQL
 * * * SQL Tuning
-* * * relation database concepts, ACID, 
-* * * ER diagrams
+* * * relation database concepts, ACID :+1:
+* * * ER diagrams :+1:
 * * * Oracle materialized views and database design with schemas and partitioning
 * * * Analytic queries
-* * * Basic SQL operations, joins etc
+* * * Basic SQL operations, joins etc :+1:
 
 * * No-SQL - Document Stores, Column Stores
 * * * Mango DB
@@ -122,13 +122,14 @@ References ( [1](https://www.safaribooksonline.com/videos/java-9-concurrency/978
 * * Examples such as Design elevator, Design remote, design snake and ladder
 * * Designing for concurrency, multi-player systems
 13. UI and Javascript
+  - JavaScript :+1:
 * * Angular
 * * Oracle JET - Knockout, requireJS
 * * JQuery
 * * React
 14. Node and Javascript
 * * Express
-15. Python
+15. Python :+1:
 * * Standard Libs
 * * Machine learning
 16. Java frameworks
@@ -142,7 +143,7 @@ References ( [1](https://www.safaribooksonline.com/videos/java-9-concurrency/978
 * * DI - Dagger2
 * * REST with Retrofit
 * * EventBus
-19. DS and Algol
+19. DS and Algol :+1:
 * * References
 [https://leetcode.com/](https://leetcode.com/)
 [https://www.hackerrank.com/](https://www.hackerrank.com/)
