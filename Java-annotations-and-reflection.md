@@ -1,1 +1,2 @@
-![](https://drive.google.com/open?id=1VI9zDBC45eOXSxfZ8DtQfhGSJ6b0AQ5Z)
+# Mindmap for Java annotations
+![](https://github.com/ganesh-bhat/Site/blob/master/java_annotations.jpg)
