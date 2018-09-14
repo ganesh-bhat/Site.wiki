@@ -65,7 +65,7 @@ References ( [1](https://www.safaribooksonline.com/videos/java-9-concurrency/978
 * * Cloning
 * * Serialization
 * * Collection classes
-* * JMH based micro benchmarking java
+* * JMH based micro benchmarking java - [reference](https://www.safaribooksonline.com/videos/high-performance-java/9781787281042)
 
 6. Java Internals
 [Reference](https://www.safaribooksonline.com/library/view/inside-javatm-2/0201787911/)
