@@ -1,10 +1,10 @@
 # Topics 
 1. REST API with JAX-RS
 2. Deploying on webserver ( Tomcat with servlet container ) and exploring J2EE web container aspecs
-* * JAX-RS
-* * JAX-WS
-* * Web Sockets
-* * JSF-JSP-Servlets
+* * - [ ] JAX-RS
+* * - [ ] JAX-WS
+* * - [ ] Web Sockets
+* * - [ ] JSF-JSP-Servlets
 
 3. Deploying on Application Server and using its services
 [Book to read](https://www.safaribooksonline.com/library/view/professional-oracle-weblogic/9780470484302/)
