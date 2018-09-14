@@ -19,14 +19,16 @@ How to handle file upload with metadata -
 Two approaches
 1. Using multi-part as the payload type - [Reference](https://stackoverflow.com/questions/25797650/fileupload-with-jax-rs)
 
-    `@POST
+    ```java
+    @POST
     @Path("/uploadfile")
     @Consumes(MediaType.MULTIPART_FORM_DATA)
     public Response upload(
         @FormDataParam("file") InputStream fileInputStream, 
         @FormDataParam("file") FormDataContentDisposition disposition) {
             //...
-    }`
+    }
+    ```
 
 2. Using two API approach
 ( Ex: Youtube video upload ) - [Reference](https://philsturgeon.uk/api/2016/01/04/http-rest-api-file-uploads/)
