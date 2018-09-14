@@ -36,10 +36,11 @@ Two approaches
 * 2nd api is just an uploader, but checks what are the size etc limits
 
 # Resource Operations
-GET
-PUT
-POST
-DELETE
+* GET - read
+* POST - create/read
+* PUT - update/replace
+* DELETE - delete
+* PATCH  - update/modify
 
 # Error codes to return
 [Reference](https://www.restapitutorial.com/httpstatuscodes.html)
@@ -65,3 +66,30 @@ Examples of most frequently used codes
 * 500 Internal Server Error
 * 405 Method not allowed
 * 501 Not implemented
+
+# Handle custom exception with ExceptionMapper
+
+```java
+@Provider
+public class MissingFileException extends Exception implements
+                ExceptionMapper<MissingFileException>
+{
+    private static final long serialVersionUID = 1L;
+ 
+    public MissingFileException() {
+        super("No File found with given name !!");
+    }
+ 
+    public MissingFileException(String string) {
+        super(string);
+    }
+ 
+    @Override
+    public Response toResponse(MissingFileException exception)
+    {
+        return Response.status(404).entity(exception.getMessage())
+                                    .type("text/plain").build();
+    }
+}
+
+```
