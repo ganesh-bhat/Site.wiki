@@ -65,7 +65,7 @@ References ( [1](https://www.safaribooksonline.com/videos/java-9-concurrency/978
 * * Cloning
 * * Serialization
 * * Collection classes
-
+* * JMH based micro benchmarking java
 
 6. Java Internals
 [Reference](https://www.safaribooksonline.com/library/view/inside-javatm-2/0201787911/)
@@ -76,6 +76,8 @@ References ( [1](https://www.safaribooksonline.com/videos/java-9-concurrency/978
 * * Java performance tuning
 * * Micro bench-marking with JMH [video](https://www.safaribooksonline.com/videos/high-performance-java/9781787281042/9781787281042-video2_2) 
 * * Java performance tuning - [Optimizing java with java internals](https://www.safaribooksonline.com/library/view/optimizing-java/9781771374866/)
+* * JVM flags for debugging
+
 
 7. AWS
 * Architecture on AWS/System design
