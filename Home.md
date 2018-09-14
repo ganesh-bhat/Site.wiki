@@ -45,10 +45,13 @@ Other Weblogic features
 * * JAVA EE patterns
 
 5. Java (9) topics
-* * Concurrency - collections and utils
+* * Concurrency
+* * * concurrent collections 
+* * * Thread management - fork join, thread pool
+* * * Thread synchronization - Concurrent utils ( locks, mutex, condition variables)
+References ( [1](https://www.safaribooksonline.com/videos/java-9-concurrency/9781788626187), [2](https://www.safaribooksonline.com/videos/java-9-concurrency/9781788479639), [3](https://www.safaribooksonline.com/videos/java-concurrency-2-e/9780134510644), [4](https://www.safaribooksonline.com/videos/java-9-concurrency/9781788478199)) 
 * * Streams
 * * Modules
-* * Concurrency
 * * DOM & SAX
 * * Generics and type erasure
 * * Annotations and reflection
@@ -58,11 +61,16 @@ Other Weblogic features
 * * Scripting
 * * Internationalization
 * * Date time
+* * Cryptography
+* * Cloning
+* * Serialization
+* * Collection classes
 
 
 6. Java Internals
+[Reference](https://www.safaribooksonline.com/library/view/inside-javatm-2/0201787911/)
 * * VM internals
-* * Class format and class loading
+* * Class format and class loading and security architecture
 * * Garbage collection
 * * Class format and class loading
 * * Java performance tuning
