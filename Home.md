@@ -125,5 +125,6 @@ Other Weblogic features
 [https://www.geeksforgeeks.org/](https://www.geeksforgeeks.org/)
 [GeeksForGeek editorial](https://www.geeksforgeeks.org/nearly-sorted-algorithm/amp/)
 
+https://github.com/ganesh-bhat/Learnings/tree/master/JavaPuzzles
 
 
