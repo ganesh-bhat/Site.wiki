@@ -36,11 +36,17 @@ Other Weblogic features
 * * Access control and firewalls
 
 4. Large scale system design
+* * AWS System design
+* * Weblogic based system design
+* * Off the shelf components system design ( use off the shelf components and design salable system ) - say Redis for in-memory cache, CDN, Firebase etc.
+
+
 5. Java 9 topics
 * * Concurrency
 * * Streams
 * * Modules
 * * Concurrency
+
 6. Java Internals
 * * VM internals
 * * Class format and class loading
@@ -61,6 +67,7 @@ Other Weblogic features
 * * Machine Learning
 * * Mobile Services
 * * IoT
+
 [Architecture reference for AWS](https://aws.amazon.com/architecture/)
 
 8. Deployment tools
@@ -72,10 +79,21 @@ Other Weblogic features
 * * Jenkins
 10. Databases
 * * SQL
+* * * SQL Tuning
+* * * relation database concepts, ACID, 
+* * * ER diagrams
+* * * Oracle materialized views and database design with schemas and partitioning
+* * * Analytic queries
+* * * Basic SQL operations, joins etc
+
 * * No-SQL - Document Stores, Column Stores
+* * * CAP theorem
 * * In Memory
 
 * * AWS components - EC2, S3, CloudFront, MapReduce, SimpleDB, RDS, SimpleQueueService, Simple Notification Service, Cloud Watch, VPC, Elastic Load Balancing, Block Store, 
 
-
+11. Hadoop
+12. Class design and design patterns
+* * Examples such as Design elevator, Design remote, design snake and ladder
+* * Designing for concurrency, multi-player systems
 
