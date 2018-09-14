@@ -93,3 +93,92 @@ public class MissingFileException extends Exception implements
 }
 
 ```
+Uncaught Exception Handling
+
+```java
+@Provider
+public class UncaughtException extends Throwable implements ExceptionMapper<Throwable>
+{
+    private static final long serialVersionUID = 1L;
+  
+    @Override
+    public Response toResponse(Throwable exception)
+    {
+        return Response.status(500).entity("Something bad happened. Please try again !!").type("text/plain").build();
+    }
+}
+```
+
+# Securing REST api
+
+[Reference](https://howtodoinjava.com/jersey/jersey-rest-security/)
+
+1. Create AuthenticationFilter
+```java
+@Provider
+public class AuthenticationFilter implements javax.ws.rs.container.ContainerRequestFilter
+{
+	@Override
+    public void filter(ContainerRequestContext requestContext)
+    {
+        Method method = resourceInfo.getResourceMethod();
+        //Access allowed for all
+        if( ! method.isAnnotationPresent(PermitAll.class))
+        {
+...
+//Decode username and password
+            String usernameAndPassword = newString(Base64.decode(encodedUserPassword.getBytes()));;
+
+//Verify user access
+            if(method.isAnnotationPresent(RolesAllowed.class))
+            {
+
+//Is user valid?
+                if( ! isUserAllowed(username, password, rolesSet))
+                {
+```
+
+2. Register AuthenticationFilter with ResourceConfig
+
+```java
+public class CustomApplication extends ResourceConfig
+{
+    public CustomApplication()
+    {
+        packages("com.howtodoinjava.jersey");
+        register(LoggingFilter.class);
+        register(GsonMessageBodyHandler.class);
+ 
+        //Register Auth Filter here
+        register(AuthenticationFilter.class);
+    }
+}
+```
+
+3. And add this resource config in web.xml file.
+
+```xml
+  <servlet>
+        <servlet-name>jersey-serlvet</servlet-name>
+        <servlet-class>org.glassfish.jersey.servlet.ServletContainer</servlet-class>
+        <init-param>
+            <param-name>javax.ws.rs.Application</param-name>
+            <param-value>com.howtodoinjava.jersey.CustomApplication</param-value>
+        </init-param>
+        <load-on-startup>1</load-on-startup>
+    </servlet>
+```
+
+4. Secure the API
+
+```java
+@Path("/employees")
+public class JerseyService
+{
+    @RolesAllowed("ADMIN")
+    @GET
+    @Produces(MediaType.APPLICATION_JSON)
+    @Consumes(MediaType.APPLICATION_JSON)
+    public Employees getAllEmployees()
+    {
+```
