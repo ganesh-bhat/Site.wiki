@@ -12,10 +12,41 @@
 
 ***
 
-Handling large payload upload
+# Handling large payload upload
 
 How to handle file upload with metadata -  - by using the two api approach -
 ( Ex: Youtube video upload ) - [Reference](https://philsturgeon.uk/api/2016/01/04/http-rest-api-file-uploads/)
 First api uploads the metadata and returns the URL to upload
 2nd api is just an uploader, but checks what are the size etc limits
+
+# Resource Operations
+GET
+PUT
+POST
+DELETE
+
+# Error codes to return
+[Reference](https://www.restapitutorial.com/httpstatuscodes.html)
+`
+1xx: Informational - Communicates transfer protocol-level information
+2xx: Success -Indicates that the client’s request was accepted successfully.
+3xx: Redirection - Indicates that the client must take some additional action in order to complete their request.
+4xx: Client Error - This category of error status codes points the finger at clients.
+5xx: Server Error - The server takes responsibility for these error status codes.
+
+200 OK
+201 Created
+202 Accepted
+204 No Content
+304 Not Modified
+400 Bad request
+401 Unauthorized
+403 Forbidden
+404 Not Found
+409 Conflict
+413 Request entity too large
+500 Internal Server Error
+405 Method not allowed
+501 Not implemented
+`
 
