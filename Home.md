@@ -24,6 +24,7 @@
 * * JAX-RPC
 * * JMX - management extensions
 
+
 Other Weblogic features
 * * In memory cache with Coherence
 * * High Availability
@@ -40,13 +41,24 @@ Other Weblogic features
 * * AWS System design
 * * Weblogic based system design
 * * Off the shelf components system design ( use off the shelf components and design salable system ) - say Redis for in-memory cache, CDN, Firebase etc.
+* * Microservice architecture
+* * JAVA EE patterns
 
-
-5. Java 9 topics
-* * Concurrency
+5. Java (9) topics
+* * Concurrency - collections and utils
 * * Streams
 * * Modules
 * * Concurrency
+* * DOM & SAX
+* * Generics and type erasure
+* * Annotations and reflection
+* * Java async IO
+* * Regex
+* * Networking, RMI, IO, Logging
+* * Scripting
+* * Internationalization
+* * Date time
+
 
 6. Java Internals
 * * VM internals
@@ -88,6 +100,8 @@ Other Weblogic features
 * * * Basic SQL operations, joins etc
 
 * * No-SQL - Document Stores, Column Stores
+* * * Mango DB
+* * * Cassandra
 * * * CAP theorem
 * * In Memory
 
@@ -126,7 +140,13 @@ Other Weblogic features
 [GeeksForGeek editorial](https://www.geeksforgeeks.org/nearly-sorted-algorithm/amp/)
 
 https://github.com/ganesh-bhat/Learnings/tree/master/JavaPuzzles
+https://www.safaribooksonline.com/library/view/advanced-topics-in/9781430266198/
+
 
 20. Docker
-21. Kubernates
-21. Blockchain - Etherium
+21. Kafka
+22. Kubernates
+23. Blockchain - Etherium
+24. Shell scripting essentials
+25. SOA & OSB middleware and SOA patterns
+26. Refactorings
