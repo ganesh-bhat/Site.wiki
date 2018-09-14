@@ -22,6 +22,7 @@
 * * Session management
 * * EMAIL integration
 * * JAX-RPC
+* * JMX - management extensions
 
 Other Weblogic features
 * * In memory cache with Coherence
@@ -96,4 +97,33 @@ Other Weblogic features
 12. Class design and design patterns
 * * Examples such as Design elevator, Design remote, design snake and ladder
 * * Designing for concurrency, multi-player systems
+13. UI and Javascript
+* * Angular
+* * Oracle JET - Knockout, requireJS
+* * JQuery
+* * React
+14. Node and Javascript
+* * Express
+15. Python
+* * Standard Libs
+* * Machine learning
+16. Java frameworks
+* * Spring and SpringBoot
+* * Akka & Play
+* * Spark
+* * Cardova
+17. Groovy
+18. Android
+* Frameworks
+* * DI - Dagger2
+* * REST with Retrofit
+* * EventBus
+19. DS and Algol
+* * References
+[https://leetcode.com/](https://leetcode.com/)
+[https://www.hackerrank.com/](https://www.hackerrank.com/)
+[https://www.geeksforgeeks.org/](https://www.geeksforgeeks.org/)
+[GeeksForGeek editorial](https://www.geeksforgeeks.org/nearly-sorted-algorithm/amp/)
+
+
 
