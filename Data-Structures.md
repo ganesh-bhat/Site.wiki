@@ -14,12 +14,20 @@ Abstract Data Types
 * Map
   - HashMap
   - HashTable(deprecated)
- - LinkedHashMap
- - TreeMap
- - WeakHashMap
- - EnumMap
- - IdentityMap
+  - LinkedHashMap
+  - TreeMap
+  - WeakHashMap
+  - EnumMap
+  - IdentityMap
 * Tree
+  - Binary Tree
+  - Binary Search Tree
+  - Red and Black Tree
+  - Avl Tree
+  - Trie
+  - Segment Tree
+  - Splay Tree
+  - B-Tree
 * Graph
 * Queue
   - ArrayDeque
