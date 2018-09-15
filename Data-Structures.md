@@ -46,13 +46,25 @@
   - BlockingQueue
     - ArrayBlockingQueue - This is a classic "bounded buffer", in which a fixed-sized array holds elements inserted by producers and extracted by consumers. Once created, the capacity cannot be changed. Attempts to put an element into a full queue will result in the operation blocking; attempts to take an element from an empty queue will similarly block.
     - LinkedBlockingQueue - optionally-bounded blocking queue based on linked nodes. This queue orders elements FIFO (first-in-first-out). The head of the queue is that element that has been on the queue the longest time. The tail of the queue is that element that has been on the queue the shortest time.Linked queues typically have higher throughput than array-based queues but less predictable performance in most concurrent applications.
-    - LinkedTransferQueue
+    - LinkedTransferQueue - when you use BlockingQueue, you can only put element into queue (and block if queue is full). With TransferQueue, you can also block until other thread receives your element (you must use new transfer method for that). This is the difference. With BlockingQueue, you cannot wait until other thread removes your element (only when you use SynchronousQueue, but that isn't really a queue).
     - PriorityBlockingQueue
     - SynchronousQueue - A blocking queue in which each insert operation must wait for a corresponding remove operation by another thread, and vice versa. Synchronous queues are similar to rendezvous channels used in CSP and Ada. They are well suited for handoff designs, in which an object running in one thread must sync up with an object running in another thread in order to hand it some information, event, or task.
 
+
 * **Deque** ( Stack + Queue )
-  - BlockingDeque   
-    - LinkedBlockingDeque
+  - BlockingDeque  - methods come in four forms, with different ways of handling operations that cannot be satisfied immediately, but may be satisfied at some point in the future: one throws an exception, the second returns a special value (either null or false, depending on the operation), the third blocks the current thread indefinitely until the operation can succeed, and the fourth blocks for only a given maximum time limit before giving up. These methods are summarized in the following table:  
+
+| **First   Element (Head)** |                  |               |                |                             |
+|------------------------|------------------|---------------|----------------|-----------------------------|
+|                        | Throws exception | Special value | Blocks         | Times out                   |
+| Insert                 | addFirst(e)      | offerFirst(e) | putFirst(e)    | offerFirst(e,   time, unit) |
+| Remove                 | removeFirst()    | pollFirst()   | takeFirst()    | pollFirst(time,   unit)     |
+| Examine                | getFirst()       | peekFirst()   | not applicable | not applicable              |
+| **Last   Element (Tail)**  |                  |               |                |                             |
+|                        | Throws exception | Special value | Blocks         | Times out                   |
+| Insert                 | addLast(e)       | offerLast(e)  | putLast(e)     | offerLast(e,   time, unit)  |
+| Remove                 | removeLast()     | pollLast()    | takeLast()     | pollLast(time,   unit)      |
+| Examine                | getLast()        | peekLast()    | not applicable | not applicable              |
 
 ## Non-Blocking
 * **Map**
