@@ -150,7 +150,7 @@ References ( [1](https://www.safaribooksonline.com/videos/java-9-concurrency/978
 * * DI - Dagger2
 * * REST with Retrofit
 * * EventBus
-19. DS and Algol :+1:
+19. Data Structures and Algol :+1: - [Data Strcutures Page](https://github.com/ganesh-bhat/Site/wiki/Data-Structures)
 * * References
 [https://leetcode.com/](https://leetcode.com/)
 [https://www.hackerrank.com/](https://www.hackerrank.com/)
