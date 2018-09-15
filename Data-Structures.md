@@ -44,11 +44,11 @@
 ## Blocking
 * **Queue**
   - BlockingQueue
-    - ArrayBlockingQueue
-    - LinkedBlockingQueue
+    - ArrayBlockingQueue - This is a classic "bounded buffer", in which a fixed-sized array holds elements inserted by producers and extracted by consumers. Once created, the capacity cannot be changed. Attempts to put an element into a full queue will result in the operation blocking; attempts to take an element from an empty queue will similarly block.
+    - LinkedBlockingQueue - optionally-bounded blocking queue based on linked nodes. This queue orders elements FIFO (first-in-first-out). The head of the queue is that element that has been on the queue the longest time. The tail of the queue is that element that has been on the queue the shortest time.Linked queues typically have higher throughput than array-based queues but less predictable performance in most concurrent applications.
     - LinkedTransferQueue
     - PriorityBlockingQueue
-    - SynchronousQueue
+    - SynchronousQueue - A blocking queue in which each insert operation must wait for a corresponding remove operation by another thread, and vice versa. Synchronous queues are similar to rendezvous channels used in CSP and Ada. They are well suited for handoff designs, in which an object running in one thread must sync up with an object running in another thread in order to hand it some information, event, or task.
 
 * **Deque** ( Stack + Queue )
   - BlockingDeque   
@@ -80,7 +80,7 @@
 * Checked
 * Empty
 
-
+## Additional google collections ( [Guava here](https://google.github.io/guava/releases/snapshot-jre/api/docs/) )
 
 
 
