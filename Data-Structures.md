@@ -36,7 +36,7 @@ Abstract Data Types
   - Stack ( Deprecated )
 * Bag
 * Heap
- - PriorityQueue
+  - PriorityQueue
 
 Synchronized
 * Vector ( Deprecated )
