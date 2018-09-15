@@ -1,19 +1,34 @@
 When you use which data structure
 
+Abstract Data Types
 * Array
-* ArrayList
-* SkipList
-* Singly LinkedList
-* Doubly LinkedList
-* Dictionary/Map ( HashMap )
-* LinkedHashMap
-* TreeMap
-* WeakHashMap
-* HashSet
-* TreeSet
+* List
+  - Vector ( Deprecated )
+  - ArrayList
+  - SkipList
+  - Singly LinkedList
+  - Doubly LinkedList
+* Set
+  - TreeSet
+  - HashSet
+* Map
+  - HashMap
+  - HashTable(deprecated)
+ - LinkedHashMap
+ - TreeMap
+ - WeakHashMap
+ - EnumMap
+ - IdentityMap
+* Tree
+* Graph
+* Queue
+  - ArrayDeque
+* Stack
+  - ArrayDeque
+  - Stack ( Deprecated )
 * Bag
-* ArrayDeque
-* PriorityQueue
+* Heap
+ - PriorityQueue
 
 Synchronized
 * Vector ( Deprecated )
