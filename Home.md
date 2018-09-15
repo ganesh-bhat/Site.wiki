@@ -1,3 +1,10 @@
+#Study references
+[Large scale system design](https://github.com/donnemartin/system-design-primer)
+
+[Coding interview university](https://github.com/jwasham/coding-interview-university)
+
+
+
 # Topics 
 1. REST API with JAX-RS
 2. Deploying on webserver ( Tomcat with servlet container ) and exploring J2EE web container aspecs
