@@ -1,6 +1,6 @@
 When you use which data structure
 
-Abstract Data Types
+# Abstract Data Types
 * Array
 * List
   - Vector ( Deprecated )
@@ -38,31 +38,49 @@ Abstract Data Types
 * Heap
   - PriorityQueue
 
-Synchronized
+# Thread safe data structures
 * Vector ( Deprecated )
 * Stack ( Deprecated )
-* BlockingQueue
-  - ArrayBlockingQueue
-  - LinkedBlockingQueue
-  - LinkedTransferQueue
-  - PriorityBlockingQueue
-  - SynchronousQueue
+* HashTable ( Deprecated )
 
-* BlockingDeque   
-  - LinkedBlockingDeque
+## Blocking
+* Queue
+  - BlockingQueue
+    - ArrayBlockingQueue
+    - LinkedBlockingQueue
+    - LinkedTransferQueue
+    - PriorityBlockingQueue
+    - SynchronousQueue
 
-* ConcurrentMap
-  - ConcurrentSkipListMap
-  - ConcurrentHashMap
+* Deque ( Stack + Queue )
+  - BlockingDeque   
+    - LinkedBlockingDeque
 
-* ConcurrentLinkedDeque
-* ConcurrentLinkedQueue
-* ConcurrentSkipListSet
-* CopyOnWriteArrayList
-* CopyOnWriteArraySet
-* DelayQueue 
+## Non-Blocking
+* Map
+  - ConcurrentMap
+    - ConcurrentSkipListMap
+    - ConcurrentHashMap
 
+* Deque ( Stack + Queue )
+  - ConcurrentLinkedDeque
+  - ConcurrentLinkedQueue
 
+* List
+  - ConcurrentSkipListSet
+  - CopyOnWriteArrayList
+  - CopyOnWriteArraySet
+
+* Queue
+  - DelayQueue 
+
+# Java Collections wrappers
+( Map, List, Set, NavigableMap, NavigableSet, SortedMap, SortedSet etc)
+* Unmodifyable 
+* Synchronized
+* Singleton
+* Checked
+* Empty
 
 
 
