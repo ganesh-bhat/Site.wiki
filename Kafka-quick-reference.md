@@ -77,3 +77,6 @@ bin/kafka-server-start.sh config/server2.properties &
 
 ## Creating topics
 bin/kafka-topics.sh --zookeeper localhost:2181 --create --topic first --partitions 2 --replication-factor 2
+
+## Check the topic creation status
+bin/kafka-topics.sh --zookeeper localhost:2181 --describe --topic first
