@@ -80,3 +80,13 @@ bin/kafka-topics.sh --zookeeper localhost:2181 --create --topic first --partitio
 
 ## Check the topic creation status
 bin/kafka-topics.sh --zookeeper localhost:2181 --describe --topic first
+
+## create console producer on the topic
+bin/kafka-console-producer.sh --broker-list localhost:9092 --topic first
+
+## create console consumer on differet window
+bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic first
+
+( ideally we should use zookeer, but looks like that option was removed, not sure on the reason )
+
+Now type in the console on producer end, consumer end must show the same.
