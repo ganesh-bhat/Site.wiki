@@ -63,6 +63,17 @@ Kafka MirrorMaker provides geo-replication support for your clusters. With Mirro
 
 Kafka only provides a total order over records within a partition, not between different partitions in a topic. Per-partition ordering combined with the ability to partition data by key is sufficient for most applications. However, if you require a total order over records this can be achieved with a topic that has only one partition, though this will mean only one consumer process per consumer group.
 
+## Start zookeeper first
+bin/zookeeper-server-start.sh config/zookeeper.properties &
 
-Creating topics
+## Start first broker/server
+Update the location for the log and start the broker
+bin/kafka-server-start.sh config/server.properties &
 
+## Start second broker/server
+Update the location for the log and start the broker
+Change the port value with port  = xyz ( different from first broker )
+bin/kafka-server-start.sh config/server2.properties &
+
+## Creating topics
+bin/kafka-topics.sh --zookeeper localhost:2181 --create --topic first --partitions 2 --replication-factor 2
