@@ -16,7 +16,7 @@ Some usecases
 * Source and target stream processing
 * Metrics collection
 
-Why not use Kafka
+Limitations/Not so good thins about Kafka
 * Coding is must to use it, its not config only system, no ready made consumers or producers
 * No data transformations
 * No encryption, authorization, authentication
@@ -62,4 +62,7 @@ Each partition has one server which acts as the "leader" and zero or more server
 Kafka MirrorMaker provides geo-replication support for your clusters. With MirrorMaker, messages are replicated across multiple datacenters or cloud regions. You can use this in active/passive scenarios for backup and recovery; or in active/active scenarios to place data closer to your users, or support data locality requirements
 
 Kafka only provides a total order over records within a partition, not between different partitions in a topic. Per-partition ordering combined with the ability to partition data by key is sufficient for most applications. However, if you require a total order over records this can be achieved with a topic that has only one partition, though this will mean only one consumer process per consumer group.
+
+
+Creating topics
 
