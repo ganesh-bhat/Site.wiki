@@ -25,7 +25,7 @@
   - Segment Tree
   - Splay Tree
   - B-Tree
-* **Graph** - network of nodes
+* **Graph** - network of nodes - [Reference](https://en.wikipedia.org/wiki/List_of_graph_theory_topics)
   - Representations  
      - Matrix
      - Adjacency list
@@ -36,6 +36,8 @@
      - Path finding ( shortest, longest etc )
      - Enumerate all paths
      - Cycle detection
+     - Coloring
+
 * **Queue**
   - ArrayDeque - both Queue and Stack backed by Array
   - LinkedList- Doubly linkedlist implementation with Queue interface
