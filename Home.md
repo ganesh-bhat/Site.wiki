@@ -30,6 +30,10 @@
 * * EMAIL integration
 * * JAX-RPC
 * * JMX - management extensions
+* * Caching in J2EE ( distributed caching )
+* * SOA
+* * RMI
+
 
 
 Other Weblogic features
@@ -45,6 +49,7 @@ Other Weblogic features
 * * Access control and firewalls
 * * SSL
 * * Proxy server and firewall
+* * J2EE patterns
 
 4. Large scale system design
 * * AWS System design
@@ -75,6 +80,8 @@ References ( [1](https://www.safaribooksonline.com/videos/java-9-concurrency/978
 - Serialization :+1:
 - Collection classes :+1:
 - JMH based micro benchmarking java - [reference](https://www.safaribooksonline.com/videos/high-performance-java/9781787281042)
+- Caching - mechanisms and implementing own - google collections
+- Unit testing frameworks and techniques
 
 6. Java Internals
 [Reference](https://www.safaribooksonline.com/library/view/inside-javatm-2/0201787911/)
@@ -146,6 +153,7 @@ References ( [1](https://www.safaribooksonline.com/videos/java-9-concurrency/978
 * * Akka & Play
 * * Spark
 * * Cardova
+* * Hibernate
 17. Groovy
 18. Android
 * Frameworks
