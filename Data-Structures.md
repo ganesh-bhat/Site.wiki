@@ -26,6 +26,16 @@
   - Splay Tree
   - B-Tree
 * **Graph** - network of nodes
+  - Representations  
+     - Matrix
+     - Adjacency list
+     - Nodes
+  - Algorithms
+     - Traversals
+     - Sorting ( topological )
+     - Path finding ( shortest, longest etc )
+     - Enumerate all paths
+     - Cycle detection
 * **Queue**
   - ArrayDeque - both Queue and Stack backed by Array
   - LinkedList- Doubly linkedlist implementation with Queue interface
