@@ -43,6 +43,8 @@ Other Weblogic features
 * * Tuning and troubleshooting
 * * Vertical and Horizontal Scaling
 * * Access control and firewalls
+* * SSL
+* * Proxy server and firewall
 
 4. Large scale system design
 * * AWS System design
