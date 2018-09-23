@@ -12,7 +12,7 @@ Some interesting design questions - [Ref](https://dev.to/fahimulhaq/top-10-syste
   - How would you support custom short URLs?
   - How to delete expired URLs etc.?
   - How to track click stats?
-* Design YouTube, Netflix or Twitch (a global video streaming service)
+* Design YouTube, Netflix or Twitch (a global video streaming service) - [Netflix actual design](https://www.youtube.com/watch?v=psQzyFfsUGU)
 * Design Facebook Messenger or WhatsApp (a global chat service)
 * Designing Quora or Reddit or HackerNews (a social network + message board service)
 * Design Dropbox or Google Drive or Google Photos (a global file storage & sharing service)
