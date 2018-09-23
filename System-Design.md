@@ -21,5 +21,7 @@ Some interesting design questions
   - Monetization
     - Collecting user messages for analytics, Paid stickers, usage limits
 
+Distributed queue design in netflix using Redis and Dynamo - [Ref](https://medium.com/netflix-techblog/distributed-delay-queues-based-on-dynomite-6b31eca37fbc)
+
 
 * Design email broadcasting system
