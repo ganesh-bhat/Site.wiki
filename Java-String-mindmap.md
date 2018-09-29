@@ -1,0 +1,1 @@
+![](https://github.com/ganesh-bhat/Site/blob/master/mindMapstrings.jpg)
