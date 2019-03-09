@@ -27,3 +27,25 @@ Combination of Supervised and unsupervised learning
 
 ## Reinforcement learning
 
+
+## Some terminologies
+- Bias - gap between predicted value and actual outcome
+- Variance - when predicted values are scattered all over place
+
+***
+
+- Underfitting - low complexity, but doesnt give results ( not capturing enough data )
+- Overfitting - very complex, difficult to learn
+
+***
+- Singal - something that can be used to make accurate predictions, capture as much as signal as possible.
+- Noise - natural variance in the data that might not offer any insights
+
+
+
+
+## Challenges in machine learning
+- Ask Interesting questions
+- Keep them separate - Training data vs testing data
+- Don't spend too much time to choose algorithm - Time investment
+
